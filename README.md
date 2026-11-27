@@ -68,18 +68,8 @@ streamlit run app.py
 3. Select the repo, branch `main`, main file `app.py` → **Deploy**.
 4. Paste the live URL at the top of this README.
 
-## 6. Repository structure
-```
-├── app.py                  # dashboard code
-├── requirements.txt
-├── README.md
-├── docs/METHODOLOGY.md      # definitions, formulas, tests
-├── .streamlit/config.toml  # theme
-├── data/player_injuries_impact.csv
-└── screenshots/            # dashboard screenshots
-```
 
-## 7. Key findings (full dataset, 652 cleaned injury records · 224 players · 8 clubs · 2019/20–2023/24)
+## 6. Key findings (full dataset, 652 cleaned injury records · 224 players · 8 clubs · 2019/20–2023/24)
 - **Injuries cluster in winter:** December (95), January (73) and November (70) are the peak months. Newcastle (119), Everton (103) and Man United (101) logged the most injuries; Newcastle also lost the most player-days (5,426).
 - **Hamstring injuries dominate** (119 cases, 18%). Hamstring, knee, ankle, calf and groin problems make up **52%** of all injuries, matching epidemiology research that reports these as the main football injuries.
 - **The overall effect on results is small and not statistically significant:** average team goal difference falls by only 0.09 per match while a player is out (paired t-test, p = 0.21). Win rate moves from 41.0% before to 38.7% during the absence.
@@ -88,14 +78,14 @@ streamlit run app.py
 - **Age does not predict the damage** (Pearson r = +0.03, p = 0.42), and neither does injury length (r = 0.00). Layoff length also does not predict comeback quality (r = −0.02, p = 0.69).
 - **Comebacks are mixed:** 29.5% of returns improved by 0.3+ rating points, 29.9% declined and 40.6% were stable. Biggest improvers: Moise Kean (+2.4), Bruno Fernandes (+1.5), Phil Jones (+1.3).
 
-## 8. Limitations
+## 7. Limitations
 Only 3 matches are tracked per phase, ratings are missing for many matches, fixture difficulty is not controlled, and
 injury severity is proxied by days out and injury type. Findings show association, not causation.
 
-## 9. Methodology
+## 8. Methodology
 See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for definitions, formulas and statistical tests.
 
-## 10. References
+## 9. References
 1. *Injuries affect team performance negatively in professional football: an 11-year follow-up of the UEFA Champions League injury study*, British Journal of Sports Medicine, 2013.
 2. Pu et al., *Football Player Injury Full-Cycle Management and Monitoring System Based on Blockchain and Machine Learning Algorithm*, International Journal of Computational Intelligence Systems 16(1), 2023.
 3. *Epidemiology of injuries in male professional and amateur football*, PubMed Central PMC10488230.

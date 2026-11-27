@@ -2,8 +2,6 @@
 
 **Mathematics for AI-II · Summative Assessment · Scenario 1 (FootLens Analytics)**
 
-![Dashboard overview](screenshots/overview.png)
-
 ## 1. Project overview
 FootLens Analytics wants to know **how player injuries change a club's results** so technical directors can plan
 training load, rotation and squad depth. This interactive Streamlit dashboard connects injuries to goal difference,

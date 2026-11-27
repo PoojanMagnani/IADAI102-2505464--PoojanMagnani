@@ -2,14 +2,6 @@
 
 **Mathematics for AI-II · Summative Assessment · Scenario 1 (FootLens Analytics)**
 
-| | |
-|---|---|
-| **Student** | `<YOUR FULL NAME>` |
-| **Candidate Reg. No.** | `<YOUR REG NUMBER>` |
-| **CRS / Course** | Artificial Intelligence / Mathematics for AI-II |
-| **School** | `<YOUR SCHOOL NAME>` |
-| **🔴 Live dashboard** | `<PASTE YOUR STREAMLIT CLOUD LINK HERE>` |
-
 ![Dashboard overview](screenshots/overview.png)
 
 ## 1. Project overview
